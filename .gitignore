@@ -1,0 +1,98 @@
+# Backend (Spring Boot)
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env.local
+frontend/.env.production
+
+# POS (Electron)
+pos/node_modules/
+pos/dist/
+pos/build/
+
+# AI Service (Python)
+ai-service/__pycache__/
+ai-service/.venv/
+ai-service/venv/
+ai-service/*.pyc
+ai-service/*.pyo
+ai-service/*.pyd
+ai-service/.Python
+ai-service/env/
+ai-service/.env
+
+# Database
+database/*.sql.backup
+database/*.dump
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+android/**/*.iml
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+*.class
+
+# Claude Code / Cursor IDE
+.claude/
+.cursor/
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
